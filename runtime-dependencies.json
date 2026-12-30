@@ -1,0 +1,163 @@
+[
+  {
+    "group": "androidx.core",
+    "artifact": "core",
+    "version": "1.9.0",
+    "pomSha256": "9da661085bb2a3ca44c07125d0cefbdd4a00d65b841a53bdb2d5600b6421e0ea",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.annotation",
+    "artifact": "annotation",
+    "version": "1.3.0",
+    "pomSha256": "049517c5256a4bbc8529fcdc90c4eaaf358180ac205c91660767df26465efbb0",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.annotation",
+    "artifact": "annotation-experimental",
+    "version": "1.3.0",
+    "pomSha256": "ba2fe46f74f68851e234246193ab896c0c01fa094cd372c1051b6bf04d79b0bb",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "org.jetbrains.kotlin",
+    "artifact": "kotlin-stdlib",
+    "version": "1.7.10",
+    "pomSha256": "6cc0cf5a2bc02dee060ebb90c3535fc3ddbd7a3bab210ace3e142aaf81764d81",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "org.jetbrains.kotlin",
+    "artifact": "kotlin-stdlib-common",
+    "version": "1.7.10",
+    "pomSha256": "1011c63b88ee94cdff5d596937307559bc55037b733cc00ce63cda3cfae0a8eb",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "org.jetbrains",
+    "artifact": "annotations",
+    "version": "13.0",
+    "pomSha256": "965aeb2bedff369819bdde1bf7a0b3b89b8247dd69c88b86375d76163bb8c397",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.collection",
+    "artifact": "collection",
+    "version": "1.0.0",
+    "pomSha256": "a7913a5275ad68e555d2612ebe8c14c367b153e14ca48a1872a64899020e54ef",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.concurrent",
+    "artifact": "concurrent-futures",
+    "version": "1.0.0",
+    "pomSha256": "4505b9a5e30a9418b59a9ad6702c3e4193aea6e691a3d03cf220c7640ad083e2",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "com.google.guava",
+    "artifact": "listenablefuture",
+    "version": "9999.0-empty-to-avoid-conflict-with-guava",
+    "pomSha256": "18d4b1db26153d4e55079ce1f76bb1fe05cdb862ef9954a88cbcc4ff38b8679b",
+    "license": "empty conflict-avoidance artifact (Guava group)"
+  },
+  {
+    "group": "androidx.lifecycle",
+    "artifact": "lifecycle-runtime",
+    "version": "2.3.1",
+    "pomSha256": "b4442a84fc397edb2e908a1fdf713c6ae7d3a87641a09ee13d10ec8ee10b331f",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.arch.core",
+    "artifact": "core-runtime",
+    "version": "2.1.0",
+    "pomSha256": "c0c4ed0160cd2ca18390015de8b392b697c173327c6b2c0947d4e62f6958c05d",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.arch.core",
+    "artifact": "core-common",
+    "version": "2.1.0",
+    "pomSha256": "83bbb3960eaabc600ac366c94cb59414e441532a1d6aa9388b0b8bfface5cf01",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.lifecycle",
+    "artifact": "lifecycle-common",
+    "version": "2.3.1",
+    "pomSha256": "8cd23d889a14095c6ce16840d29b1a6388fa5e115144c1309d4d6d469c1bc351",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.versionedparcelable",
+    "artifact": "versionedparcelable",
+    "version": "1.1.1",
+    "pomSha256": "5f51e65873ca612de3838fa90d2ee95b8d040efd31b9c390a19bf94d615cdb2f",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.media3",
+    "artifact": "media3-exoplayer",
+    "version": "1.1.1",
+    "pomSha256": "2a109661fbceb8449c8c3dc877c5a93f85395ece199720a582c9485384fbbcf5",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.media3",
+    "artifact": "media3-common",
+    "version": "1.1.1",
+    "pomSha256": "dcc21420a2298d935507db0ae202501a64f2717dffb1b501274ce3c82576da55",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "com.google.guava",
+    "artifact": "guava",
+    "version": "31.1-android",
+    "pomSha256": "66292995644e95537ee97a89e8990171d8f3c26acf984830a7791997073d451d",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "com.google.guava",
+    "artifact": "failureaccess",
+    "version": "1.0.1",
+    "pomSha256": "e96042ce78fecba0da2be964522947c87b40a291b5fd3cd672a434924103c4b9",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.media3",
+    "artifact": "media3-container",
+    "version": "1.1.1",
+    "pomSha256": "1ddc828d5ebf662b61d209c647dbec5d567c2708623db05590dc84b23ec0b093",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.media3",
+    "artifact": "media3-database",
+    "version": "1.1.1",
+    "pomSha256": "c0903820a55b18063ab0cd67eeb2f2021969e8bd60839d4996c9a2295d62f53a",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.media3",
+    "artifact": "media3-datasource",
+    "version": "1.1.1",
+    "pomSha256": "9f1cdb036d3bdd68d8a7a548c978a011c881fe8b98c7102e4bb2ba17c9d8d698",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.media3",
+    "artifact": "media3-decoder",
+    "version": "1.1.1",
+    "pomSha256": "2eae2d2b28995a9670df240321f3a863693e6077852fc0866034e61d8544b75f",
+    "license": "Apache-2.0"
+  },
+  {
+    "group": "androidx.media3",
+    "artifact": "media3-extractor",
+    "version": "1.1.1",
+    "pomSha256": "f55d24541314b3422f7417449055341ae15f57020f29b9080b2a9ed8df1e0279",
+    "license": "Apache-2.0"
+  }
+]

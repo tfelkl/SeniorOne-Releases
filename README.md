@@ -12,3 +12,6 @@ SeniorOne ist eine offline-orientierte Medien-, Kommunikations- und Freizeit-App
 
 ## Datenschutz und Rückmeldung
 SeniorOne verarbeitet die ausgewählten lokalen Medien und Spielinteraktionen auf dem Gerät. Die Update-Prüfung benötigt eine Internetverbindung zu GitHub. Bitte keine persönlichen Gesundheitsinformationen, privaten Fotos oder Tonaufnahmen in öffentliche Issues einstellen.
+
+## Drittanbieter-Hinweise
+[Hinweise zu Stimmen, Geräuschen und Bibliotheken](THIRD_PARTY_NOTICES.md), [Apache-2.0-Lizenz](Apache-2.0.txt) und [Laufzeitabhängigkeiten](runtime-dependencies.json).
